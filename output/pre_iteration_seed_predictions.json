@@ -1,0 +1,1168 @@
+{
+  "predictions": [
+    {
+      "run_id": "001",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "004",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The third subplot should use a base 3 logarithmic scale on the x-axis. Observed The third subplot uses a base 10 logarithmic scale on the x-axis, as indicated by the tick labels (e.g., 10⁻¹, 10⁰, 10¹)."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The x-axis of the fourth subplot should be on a logarithmic scale. Observed The x-axis of the fourth subplot is linear, not logarithmic, as indicated by the evenly spaced tick marks and the absence of a log scale label."
+        }
+      ]
+    },
+    {
+      "run_id": "008",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including labels and titles, must be clearly legible with sufficient contrast and no clipping or overlap. Observed The labels on the left side (Source) and right side (Target) of the Sankey diagram are rendered in a very light gray color, making them difficult to read against the white background. This low contrast renders the text hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "009",
+      "errors": []
+    },
+    {
+      "run_id": "010",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "013",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The x-axis limits are set to 0 to 20. Observed The x-axis ranges from -5 to 25, as seen in the plot's x-axis labels and the visible grid."
+        },
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart uses the reversed plasma colormap. Observed The plot uses a rainbow-like color map, which is not the reversed plasma colormap."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The x-axis should range from 0 to 20, evenly spaced. Observed The x-axis extends from -5 to 25, which exceeds the required range of 0 to 20."
+        }
+      ]
+    },
+    {
+      "run_id": "016",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected Versions with share below 0.5% must be dropped. Observed The chart includes 'Firefox 52.0' (0.5), 'Firefox 60.0' (0.4), 'Safari 10.1' (0.3), 'UC Browser 7.0' (0.36), and 'Yandex Browser 19.4' (0.29), all below 0.5%. 'Firefox 52.0' is exactly 0.5%, which should be included. However, 'Firefox 60.0' (0.4) and 'Safari 10.1' (0.3) are below 0.5% and are still plotted."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All version labels in the outer ring must be clearly legible with no overlapping or clipped text. Observed The labels for 'Safari 10.1', 'Safari 11.1', 'Safari 12.0', and 'Safari 5.1' are clipped and overlapping, making them difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "021",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The median line of every box must sit at that service's median latency. Observed The median line in the 'auth' box is at 100 ms, but the actual median of [82, 91, 95, 99, 104, 110, 118, 240] is (99 + 104) / 2 = 101.5 ms. The median line in the 'search' box is at 165 ms, but the actual median of [130, 142, 150, 158, 165, 171, 180, 195] is (158 + 165) / 2 = 161.5 ms. The median line in the 'checkout' box is at 77 ms, but the actual median of [60, 66, 72, 77, 83, 90, 96, 300] is (77 + 83) / 2 = 80 ms. The median line in the 'catalog' box is at 60 ms, but the actual median of [45, 52, 58, 61, 65, 70, 74, 80] is (61 + 65) / 2 = 63 ms."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All x-axis tick labels (auth, catalog, search, checkout) must be legible and not clipped or overlapping. Observed The x-axis label 'auth' is partially clipped at the left edge of the plot area, making it difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "022",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The y-axis label 'Active Users' in the right panel (logarithmic scale) must be legible and not clipped or obscured. Observed The y-axis label 'Active Users' in the right panel is partially clipped at the top, with the last few letters cut off, making it difficult to read fully."
+        }
+      ]
+    },
+    {
+      "run_id": "023",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Colorbar should be fully visible and not clipped. Observed The colorbar on the right side of the right panel is clipped at the top and bottom edges."
+        }
+      ]
+    },
+    {
+      "run_id": "025",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart should be a sunburst chart with hierarchical structure based on 'Major Area', 'Regions', and 'Country', with 'Overall score' as the value. The center of the circle should be hollow. Observed The chart is a pie chart with only 'Country' labels and 'Overall score' as the value, without any hierarchical structure. The center is hollow, but the chart does not follow the required hierarchy."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text labels for countries and regions should be legible and not clipped or overlapping. Observed Text labels for countries and regions are clipped and overlapping, especially around the outer edge of the sunburst chart, making them difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "026",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart should be a sunburst with a hollow center, showing hierarchical data from 'Major Area', 'Regions', and 'Country', with 'Overall score' as values. Observed The chart shows a simple concentric circle with the text '/CAfrica' in the center, but no hierarchical structure or data from the CSV file. The center is not hollow, and the chart does not display the required hierarchy or values."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The center of the sunburst chart should be hollow, with no text or data elements inside. Observed The center of the chart contains the text '/CAfricaa:', which is a clipped and malformed label, indicating that the center is not hollow and text is improperly placed."
+        }
+      ]
+    },
+    {
+      "run_id": "028",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels and title, must be fully visible and legible without clipping or overlap. Observed The title 'Monthly Highest Temperature in Amherst (2004-2015)' is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "029",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles, labels, and legends, must be fully visible and legible without clipping or overlap. Observed The title 'Cumulative Distribution Functions: Normal, Laplacian, and Cauchy' is partially clipped at the top edge of the figure."
+        }
+      ]
+    },
+    {
+      "run_id": "030",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The figure suptitle should be exactly 'Sharing x per column, y per row'. Observed The figure suptitle is 'Shared axes'."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The figure should have a suptitle 'Sharing x per column, y per row'. Observed The figure has a suptitle 'Shared axes', which does not match the required title."
+        }
+      ]
+    },
+    {
+      "run_id": "031",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The legend entries must be exactly Agree, Neutral, Disagree. Observed The legend shows entries labeled Agree, Neutral, Disagree, but the colors are incorrect: Agree is blue, Neutral is orange, Disagree is green. The code assigns the first label ('Agree') to the first bar group (blue), the second label ('Neutral') to the second bar group (orange), and the third label ('Disagree') to the third bar group (green). This matches the code's label order, but the colors do not match the expected label-to-color mapping."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text annotation 'Highest disagreement: Open Floor Plans (48%)' must be clearly legible and not clipped or overlapping other elements. Observed The text annotation is clipped at the top edge of the chart area, with the top portion of the text cut off, making it partially unreadable."
+        }
+      ]
+    },
+    {
+      "run_id": "034",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart must have no x and y ticks. Observed The chart has x and y ticks visible, with labels from 0 to 14 on both axes."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Title is present and legible. Observed No title is visible on the chart."
+        }
+      ]
+    },
+    {
+      "run_id": "038",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Legend clearly distinguishes smokers from non-smokers. Observed The legend is present and correctly labels 'Smoker' (green) and 'Non-smoker' (grey), but the text is small and the green square is not clearly visible against the dark background, making it hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "039",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The y-axis should be labeled 'Latitude' without '(Mercator)'. Observed The y-axis is labeled 'Latitude (Mercator)'."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected A straight line y=x in the Mercator projection, with y-axis values corresponding to Mercator-projected latitudes and x-axis values as longitudes from -180 to 180. Observed The plotted line is not a straight line; it is a curve that flattens at the extremes and sharply increases near the edges, indicating incorrect Mercator projection scaling."
+        }
+      ]
+    },
+    {
+      "run_id": "046",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Title must be present and legible: 'This might seem unnecessary, but it's possible!'. Observed The title 'This might seem unnecessary, but it's possible!' is not visible in the final image. The top of the plot is empty, indicating the title is missing or clipped."
+        }
+      ]
+    },
+    {
+      "run_id": "047",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected One bar per country, drawn as three stacked segments that together reach 100. Each segment must start where the segment below it ends. Observed The chart shows only one bar with a single blue segment, which is labeled as 'renewables' in the legend. The bar does not reach 100% and there are no segments for nuclear or fossil sources."
+        },
+        {
+          "family": "wrong_data",
+          "evidence": "Expected Convert the terawatt-hours to percentages of each country's own total before plotting; do not plot the raw TWh. Observed The chart shows a single bar with a value of 47.9, which is the raw TWh value for fossil fuel generation in France, not a percentage. The y-axis is labeled 'Percentage Share (%)', but the data is not converted to percentages."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected A 100% stacked bar chart with one bar per country (France, Germany, Brazil, India, Canada) showing the percentage share of electricity from Nuclear, Fossil, and Renewables, stacked in that order from bottom to top. Observed The chart shows only a single bar with a value of 47.9, which is not a percentage of 100. The bar is not stacked, and there is no visual representation of the three energy sources. The x-axis label is 'Country' but the tick label is '47.9', which is incorrect. The y-axis is labeled 'Percentage Share (%)' correctly, but the data is not displayed as a stacked bar chart."
+        }
+      ]
+    },
+    {
+      "run_id": "050",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The final phase must be labeled 'Hurray!' and be highlighted with a blue color and bold font. Observed The final phase is labeled 'Hurray!' and is colored blue, but the font is not bold; it appears to be regular weight."
+        }
+      ]
+    },
+    {
+      "run_id": "051",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The first panel must be titled exactly `Varying Density`. Observed The first panel is titled `Varying density` with a lowercase 'd'."
+        }
+      ]
+    },
+    {
+      "run_id": "052",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Legend is legible and does not overlap with other elements. Observed The legend is positioned in the top-left corner and overlaps with the text annotation 'γ = 1.0' and 'Ω = 2.0', making it partially obscured and hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "053",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "055",
+      "errors": []
+    },
+    {
+      "run_id": "059",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected x-axis label 'x' is legible and not clipped or overlapping. Observed The x-axis label 'x' in the right subplot is partially clipped at the bottom edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "060",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements must be legible with no clipping or overlapping. Observed The text 'Ineffective Advertising' under 'Marketing and Sales Strategy' is partially clipped at the top, making it difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "062",
+      "errors": []
+    },
+    {
+      "run_id": "065",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "068",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The x-axis must be limited to -180 to 180. Observed The x-axis extends from -200 to 200, as seen in the plot's x-axis range."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected x-axis limits set to -180 to 180. Observed x-axis extends from -200 to 200, exceeding the required range."
+        }
+      ]
+    },
+    {
+      "run_id": "069",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The legend should have distinct, non-overlapping labels with sufficient contrast and no clipping. Observed The legend at the bottom of the chart has overlapping text and low contrast between the labels and the background, making it hard to read. Specifically, the label 'Africa' in the legend is partially obscured by the adjacent 'Oceania' label, and the text is light green on a light green background, resulting in poor contrast."
+        }
+      ]
+    },
+    {
+      "run_id": "070",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All lines and text elements are clearly visible without clipping or overlap. Observed The legend entries are partially clipped at the bottom, with the last few characters of each label cut off, making them hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "074",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels, title, and legend, should be fully visible and not clipped or overlapping. Observed The top of the title 'Dual Y-Axis Plot' is clipped by the figure boundary."
+        }
+      ]
+    },
+    {
+      "run_id": "075",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels, legend, and title, must be fully visible and legible without clipping or overlap. Observed The y-axis label 'g' in the first subplot is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "077",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text annotation for the peak must be legible and not clipped or overlapping other elements. Observed The text annotation 'Peak: 3452.7 TAF (week 17)' is partially clipped at the top-right edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "079",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The plot must use the CMRmap colormap. Observed The plot uses a colormap that transitions from dark purple to yellow, which is not the CMRmap colormap."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected No clipped or overlapping text. Observed The title 'Filled 3D Tricontour Plot' is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "080",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (tick labels, title, axis labels, annotations) must be fully visible and not clipped or overlapping. Observed The x-axis label 'Genre' is partially clipped at the bottom of the chart."
+        }
+      ]
+    },
+    {
+      "run_id": "081",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart should be a 3D voxel plot with axes labeled 'r', 'g', and 'b'. Observed The plot is a 2D color gradient image with axes labeled 'r' and 'g', and no 'b' axis is visible. The plot does not show a 3D voxel structure."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected A 3D voxel plot with labeled axes `r`, `g`, `b` and a title, showing a cube centered at [0.5, 0.5, 0.5] with side length 0.5, rendered with RGB color channels and equal aspect ratio. Observed The image shows a 2D heatmap with axes labeled `r` and `g`, which is not a 3D voxel plot. There is no `b` axis, no title, and the plot is not a 3D visualization. The figure size and color scheme do not match the requirements."
+        }
+      ]
+    },
+    {
+      "run_id": "082",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The median line of every box must sit at that service's median latency. Observed The median line in the 'auth' box is at approximately 102 ms, but the median of [82, 91, 95, 99, 104, 110, 118, 240] is (99 + 104) / 2 = 101.5 ms. The median line in the 'catalog' box is at approximately 60 ms, but the median of [45, 52, 58, 61, 65, 70, 74, 80] is (61 + 65) / 2 = 63 ms. The median line in the 'search' box is at approximately 160 ms, but the median of [130, 142, 150, 158, 165, 171, 180, 195] is (158 + 165) / 2 = 161.5 ms. The median line in the 'checkout' box is at approximately 80 ms, but the median of [60, 66, 72, 77, 83, 90, 96, 300] is (77 + 83) / 2 = 80 ms. The medians for 'auth', 'catalog', and 'search' are off by 0.5-3 ms, which is likely due to rounding or rendering, but the 'catalog' median is off by 3 ms, which is a significant discrepancy."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (title, axis labels, tick labels) must be fully visible and not clipped or overlapping. Observed The top of the title 'Distribution of Request Latency Across Backend Services' is clipped by the figure's upper boundary."
+        }
+      ]
+    },
+    {
+      "run_id": "083",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The second row should display horizontal and vertical event plots using gamma-distributed data with shape=5 and size=80x70. Observed The second row plots use gamma-distributed data, but the horizontal plot (bottom-left) shows 80 categories on the y-axis and 20 events on the x-axis, while the vertical plot (bottom-right) shows 80 categories on the x-axis and 20 events on the y-axis. The data size is 80x70, but the plot dimensions are inconsistent with the expected 80 categories and 70 events."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles, labels, and tick marks, should be clearly legible with sufficient contrast and no clipping or overlap. Observed In the bottom-right subplot, 'Vertical Event Plot (Gamma)', the y-axis label 'Events' is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "086",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The second chart should have distinct face alpha and edge alpha values for each bar, with face_alpha + edge_alpha = 1. Observed The second chart uses face_alpha = abs(y)/max(abs(y)) and edge_alpha = 1 - face_alpha, but the edge alpha is not properly applied. The bars have varying face alpha but the edge color remains solid black, not semi-transparent."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles, axis labels, and tick labels, should be fully visible and legible without clipping or overlap. Observed In the right subplot, the title 'Adjusted transparencies for each bar and each edge' is partially clipped at the top, with the last few characters cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "087",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (titles, labels, legends) must be fully visible and not clipped or overlapping. Observed In the top-right subplot (logit y scale, x in (-5, 5)), the title 'logit y scale, x in (-5, 5)' is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "089",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "090",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (title, axis labels, tick labels) must be fully visible and not clipped or overlapping. Observed The top of the title 'Commute Times by Mode of Transport' is clipped by the figure's upper border."
+        }
+      ]
+    },
+    {
+      "run_id": "091",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All subplot titles ('center', 'zero', 'axes', 'data') should be legible and not clipped or overlapping. Observed The title 'center' in the top-left subplot is partially clipped at the top edge of the subplot."
+        }
+      ]
+    },
+    {
+      "run_id": "096",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "097",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Colorbar label should be clearly visible and not clipped or overlapping with other elements. Observed The colorbar label 'f(x, y) = sin(x) * cos(y)' is partially clipped at the bottom, with the last few characters cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "098",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected Two plots on the same axes with different left and right scales. Observed Only one y-axis (left) is used; both data series are plotted against the same y-axis. The right y-axis is not created or used."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels, title, and legend, should be fully visible and not clipped or overlapping. Observed The top-right corner of the plot is clipped, cutting off the upper portion of the y-axis label 'Amplitude' and the top of the legend box."
+        }
+      ]
+    },
+    {
+      "run_id": "099",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected No clipped or overlapping text. Observed The radial tick labels (2, 4, 6, 8, 10) on the right side of the plot are partially clipped by the figure boundary."
+        }
+      ]
+    },
+    {
+      "run_id": "103",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "104",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text annotation reading 'Peak: 412 visits' should be clearly visible and legible. Observed The text annotation 'Peak: 412 visits' is present and readable, but it is partially clipped at the top edge of the plot area, making the top of the text slightly cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "105",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels, titles, and tick labels, should be fully visible and not clipped or overlapping. Observed The x-axis label 'Four separate samples' in the right subplot is partially clipped at the bottom edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "106",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected Title is exactly 'Filled 3D tricontour'. Observed Title is 'Filled 3D tricontoour'."
+        },
+        {
+          "family": "wrong_data",
+          "evidence": "Expected Colormap is CMRmap. Observed Colormap is jet."
+        }
+      ]
+    },
+    {
+      "run_id": "108",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles, labels, and tick marks, must be fully visible and not clipped or overlapping. Observed In the Cairo subplot, the y-axis label 'Temperature (°C)' is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "111",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The plot must use the specified colors: 'purple', 'orange', 'grey', and 'pink', each corresponding to a unique y=k layer. Observed The plot uses 'purple', 'orange', 'grey', and 'pink' for the first four layers, but the colors are not consistently assigned to the correct y=k layers. The last bar of each set is colored 'black', which is correct, but the color order appears to be incorrect."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (title, axis labels, tick labels) should be clearly legible with sufficient contrast and no clipping or overlap. Observed The x-axis label 'X Values (0-29)' is partially clipped at the bottom of the plot and is difficult to read due to its position and the angle of the axis."
+        }
+      ]
+    },
+    {
+      "run_id": "112",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The lower panel's y axis must start at 0. Observed The lower panel's y-axis starts at approximately 2.5, not 0. The y-axis label shows 'value' and the tick marks are 2.5, 5.0, 7.5, 10.0, indicating the axis begins at 2.5."
+        },
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The figure must be 7 by 6 inches. Observed The figure size is 5 by 4 inches, as specified in the code with `figsize=(5, 4)`."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The y-axis label 'value' must be legible and not clipped or obscured. Observed The y-axis label 'value' is partially obscured by the left edge of the plot and is cut off at the bottom, making it difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "115",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected One circular marker per group at the group's median, plotted on top of the violins. Observed No circular markers are visible on the chart; only the violins and their median lines are present."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Each group's median must be shown as a single circular marker on top of the violin plot. Observed The median values are not plotted as circular markers on top of the violins. The medians are shown as horizontal lines inside the violins, but no separate circular markers are present."
+        }
+      ]
+    },
+    {
+      "run_id": "117",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected 3D plot with axes labeled 'u', 'v', and 'w'. Observed 2D plot with only 'u' and 'v' axes; 'w' is not plotted as a 3D axis."
+        },
+        {
+          "family": "wrong_data",
+          "evidence": "Expected Title exactly 'Rossler Attractor'. Observed Title is 'Rossler Attractor' (missing 'e' in 'Rossler')."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected 3D plot with labeled axes u, v, w. Observed The plot is 2D, showing only u and v axes. The w axis is missing, and the plot is not in 3D space."
+        }
+      ]
+    },
+    {
+      "run_id": "124",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels and title, should be fully visible and not clipped or overlapping. Observed The title 'Polar Bar Plot with Random Diameters and Thicknesses' is partially clipped at the top edge of the plot."
+        }
+      ]
+    },
+    {
+      "run_id": "125",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All bar labels (checkout counts) must be legible and not clipped or overlapping. Observed The bar label '4128' for the 'Mystery' genre is partially clipped at the top of the chart, making it difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "126",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The y-axis must start at 0. Observed The y-axis starts at a value below 0, approximately -10, as the curve begins below the x-axis and the axis label 'y' is positioned at the bottom of the plot."
+        }
+      ]
+    },
+    {
+      "run_id": "128",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The y-axis should only label discrete values where data is available, specifically y = k (a single value). Observed The y-axis labels show a range of values from -5 to 5, indicating that the axis is labeled for multiple layers instead of just the single layer k."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The y-axis should label discrete values 0, 1, 2, 3, 4, 5, corresponding to the data layers. Observed The y-axis labels are incorrectly displayed as -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, which is incorrect and misleading."
+        }
+      ]
+    },
+    {
+      "run_id": "129",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart should be a doughnut chart with concentric rings for each year, not a horizontal bar chart. Observed The chart is a horizontal bar chart with separate bars for each year, not concentric doughnut rings."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected A doughnut chart with concentric rings representing years 2015-2019, with the innermost ring as 2015 and outermost as 2019. Observed The chart is a horizontal bar chart, not a doughnut chart, with years listed on the y-axis and market share on the x-axis."
+        }
+      ]
+    },
+    {
+      "run_id": "130",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The plot uses a perceptually uniform colormap such as viridis for engine displacement. Observed The plot uses the 'jet' colormap, which is not perceptually uniform and can misrepresent data due to non-linear color transitions."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Color bar should use a perceptually uniform colormap such as viridis. Observed The color bar uses a colormap that transitions from purple to red to yellow, which is not the specified viridis colormap."
+        }
+      ]
+    },
+    {
+      "run_id": "131",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart must have a 2x2 grid of subplots with the correct titles and data types. Observed The chart has a 2x2 grid of subplots, but the plots are not event plots as required. Instead, they are imshow plots of the data arrays, which is a different chart type."
+        },
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The first row should show horizontal and vertical event plots using random data of size 8x70. Observed The first row shows horizontal and vertical plots of random data, but they are imshow plots, not event plots. The data is correctly 8x70."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles and labels, should be legible with sufficient contrast and no clipping or overlap. Observed The text 'vertical, gamma data' in the bottom-right subplot is partially clipped at the bottom edge of the plot area, making it partially unreadable."
+        }
+      ]
+    },
+    {
+      "run_id": "135",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including category labels and causes, must be fully visible and legible without clipping or overlap. Observed The text 'Problem: Decreased Sales Performance' at the right end of the diagram is partially clipped by the image boundary, making it incomplete and hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "136",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The first broken bar (blue) should be at y=10 with segments at x=98 (width=28) and x=128 (width=47). Observed The blue bar is at y=20 (Jim), not y=10 (Bill). The segments are at x=100 (width=28) and x=128 (width=47), not x=98."
+        },
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The y-axis tick labels should be ['Bill', 'Jim'] with 'Bill' at the bottom and 'Jim' at the top. Observed The y-axis labels are reversed: 'Jim' is at the top and 'Bill' is at the bottom."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text 'race interrupted' should be legible and not clipped or overlapping with other elements. Observed The text 'race interrupted' is partially clipped at the right edge of the plot and overlaps with the red arrow, making it difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "141",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The y-axis labels are the country names: USA, UK, Germany, Spain, China, Italy. Observed The y-axis labels are Italy, China, Spain, Germany, UK, USA."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels, title, legend, and data labels, should be clearly legible with sufficient contrast and no overlap or clipping. Observed The legend in the top-right corner is partially clipped; the right edge of the legend box is cut off, and the text for 'Formula 1' and 'Tennis' is truncated."
+        }
+      ]
+    },
+    {
+      "run_id": "142",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The bars must be horizontal. Observed The chart displays vertical bars, not horizontal bars."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels, title, legend, and data labels, must be clearly legible with sufficient contrast and no clipping or overlap. Observed The data labels inside the bars are difficult to read due to low contrast between the white text and the background colors of the stacked segments. For example, in the USA bar, the value '12' is displayed in white on a red segment, which has low contrast and is hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "143",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The first subplot should show exponential decay with a decay factor of 7.0, with the y-axis on a logarithmic scale. Observed The first subplot shows exponential decay with a decay factor of 7.0, but the y-axis is not on a logarithmic scale. The y-axis is linear, as the values range from 0.0 to 1.0, and the plot is a standard exponential decay curve."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The fourth subplot should have error bars with positive values only, and the y-axis should be on a logarithmic scale with a lower limit of 0.15. Observed In the fourth subplot, the error bars extend below zero, indicating negative values, which is invalid for a logarithmic scale. The y-axis label shows '1e7', suggesting a scale issue, and the error bars are plotted in a way that implies negative error values, which are not visible on a log scale."
+        }
+      ]
+    },
+    {
+      "run_id": "145",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "146",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text should be fully visible and not clipped or overlapping. Observed The text 'Decreased Sales Performance' at the head of the diagram is partially clipped on the right side, with the last few letters cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "150",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including axis labels and legend, must be fully visible and not clipped or overlapping. Observed The z-axis label 'Probability (Gaussian)' is partially clipped at the top of the plot, and the legend entries are overlapping with the plot area, making some labels difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "153",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (title, axis labels, tick labels) should be fully visible and legible with sufficient contrast and no overlap. Observed The y-axis label 'Exam Score' is partially clipped at the top of the plot area, and the x-axis label 'Hours Studied' is partially clipped at the bottom. The top of the y-axis label is cut off by the plot's upper boundary, and the bottom of the x-axis label is cut off by the lower boundary."
+        }
+      ]
+    },
+    {
+      "run_id": "155",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The first plot must use a colormap ranging from dark blue to light yellow. Observed The first plot uses a 'viridis' colormap, which ranges from dark blue to yellow-green, not light yellow. The custom colormap is defined but not applied; the default 'viridis' is used instead."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles and axis labels, must be fully visible and legible without clipping or overlap. Observed The suptitle 'Triangulated 3D surfaces' is partially clipped at the top edge of the figure."
+        }
+      ]
+    },
+    {
+      "run_id": "156",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The x-axis must be a genuine date axis with real date objects, and the labels must be legible and not clipped or overlapping. Observed The x-axis labels are clipped at the bottom of the plot, with the first label '2023-01' partially cut off and subsequent labels overlapping or truncated, making them hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "161",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected data2 (sin(2πt)) plotted on a secondary y-axis with a dotted line. Observed data2 is plotted on the same axis as data1 (exp(t)) with a solid line, not a dotted line, and the secondary y-axis is not used."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Legible y-axis labels for both the left and right scales. Observed The left y-axis label 'exp(t)' is partially clipped at the top of the plot, making it difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "163",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The maximum of f(x, y) = sin(x) * cos(y) occurs at (x, y) = (-π/2, 0) ≈ (-1.57, 0). The chart should mark this point with a single red marker and annotate it as 'Max Potential'. Observed The chart marks the point (np.argmax(Z), np.argmin(Z)) = (60, 0), which corresponds to (x=3.0, y=-2.0), the bottom-right corner of the grid. This is not the true maximum of the function."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Colorbar label 'Potential' should be fully visible and not clipped or overlapping with other elements. Observed The colorbar label 'Potential' is partially clipped at the top edge of the figure, with the top portion of the text cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "164",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The x-axis must start at 0. Observed The x-axis starts at 5, as seen in the plot's leftmost tick and the visible range of the x-axis."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected x-axis label is 'seconds since start' and is fully visible. Observed The x-axis label 'seconds since start' is present and legible, but the text is partially clipped at the right edge of the plot area, cutting off the final portion of the label."
+        }
+      ]
+    },
+    {
+      "run_id": "165",
+      "errors": []
+    },
+    {
+      "run_id": "166",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart should use a polar coordinate system. Observed The chart is a Cartesian bar plot, not a polar bar plot."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All item labels should be legible and not clipped or overlapping. Observed The labels for items 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 in Group A are clipped at the top of the plot and overlap with adjacent bars, making them difficult to read."
+        }
+      ]
+    },
+    {
+      "run_id": "167",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text annotation for the peak must be legible and not clipped or overlapping other elements. Observed The text annotation 'Peak: 3452.7 TAF (week 17)' is partially clipped at the top-right edge of the plot area and overlaps the top border of the chart."
+        }
+      ]
+    },
+    {
+      "run_id": "168",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "169",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The scatter plot's x-axis should be labeled 'x' and y-axis 'y'. Observed The x-axis is labeled 'x', but the y-axis is labeled 'y' with a typo: 'y' is written as 'y' with a different font or character, and the label is not properly aligned."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The figure should have a title (suptitle). Observed There is no visible title on the figure."
+        }
+      ]
+    },
+    {
+      "run_id": "170",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including titles, labels, and tick marks, should be legible with sufficient contrast and no overlap. Observed In the bottom-left subplot ('Horizontal Event Plot (Gamma)'), the x-axis label 'Position' and the y-axis label 'Event' are partially obscured by the data points, which are densely packed and extend close to the axis labels. This creates visual crowding and reduces readability."
+        }
+      ]
+    },
+    {
+      "run_id": "171",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "173",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The y-axis should start from 0. Observed The y-axis starts from a value above 0, approximately 80, as the curve begins at z=0 with f(z) ≈ 80."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text at the center of the shaded region should be legible and not clipped or overlapping with other elements. Observed The text containing the integral formula is clipped at the top and bottom edges of the shaded region, making it partially obscured and hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "175",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Legend entries should be clearly visible and not clipped or overlapping. Observed The legend entry for 'y = 3' is partially clipped at the top of the plot area, and the text for 'y = 2' is partially obscured by the bars."
+        }
+      ]
+    },
+    {
+      "run_id": "177",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected A pie chart showing 35% apples, 45% oranges, and 20% bananas, with the apple slice separated. Observed The left subplot is a bar chart, not a pie chart, showing the same proportions as a bar chart."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected A pie chart showing the distribution of fruits in a basket with a separated slice for apples. Observed The left panel is a bar chart, not a pie chart, showing fruit distribution. The required pie chart is missing."
+        }
+      ]
+    },
+    {
+      "run_id": "180",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected No clipped or overlapping text; all labels and titles are fully visible and legible. Observed The title 'Filled 3D Tricontour Plot' and the subtitle 'Radii: 0.2 to 1.2, Full Circle' are partially clipped at the top of the plot, with the top edge of the text cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "181",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "183",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected Only include the countries of Asia and Europe. Observed The chart includes countries from Africa, Asia, and Europe. The outer ring shows segments for Africa, which violates the requirement."
+        },
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected Show a legend naming the continents of the inner ring. Observed The chart does not have a legend for the continents. The inner ring labels 'Asia', 'Europe', and 'Africa' are text labels, not a legend."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Only Asia and Europe should be included in the sunburst plot. Observed The plot includes Africa in addition to Asia and Europe, which violates the requirement to only include Asia and Europe."
+        }
+      ]
+    },
+    {
+      "run_id": "191",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart should be a sunburst chart with a hollow center, structured by 'Major Area', 'Regions', and 'Country', with 'Overall score' as the value. The legend should show region colors: Europe (dark green), Asia (yellow), Americas (blue), Oceania (purple), Africa (green). The title should be 'Global Food Security Index, 2020' with subtitle 'Overall score 0-100, 100 = best environment'. The image should be saved as 'figure.png' with dimensions 1000x1000 pixels. Observed The final chart is a treemap, not a sunburst chart. It does not have a hollow center. The hierarchy is not correctly represented as a radial chart. The legend is missing. The title and subtitle are present but the chart is not a sunburst. The image is saved as 'figure.png' with the correct dimensions."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text labels (country codes, region labels) must be fully visible and not clipped or overlapping. Observed The country code 'BFA' at the bottom right is partially clipped by the image boundary."
+        }
+      ]
+    },
+    {
+      "run_id": "195",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Color bar should be clearly visible and legible, with readable labels and a clear gradient. Observed The color bar on the right side of the plot is partially obscured by the 'YZ Plane Projection' subplot, making the labels and gradient difficult to read. The text 'Engine Displacement (cc)' is clipped at the top and bottom, and the color gradient is compressed, reducing contrast and readability."
+        }
+      ]
+    },
+    {
+      "run_id": "196",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Beeswarm plot data points should be clearly visible and not obscured by other elements. Observed The beeswarm plot points for Group 2 are partially obscured by the boxplot fill color, which is a light orange shade, making it difficult to distinguish individual points in the overlapping region."
+        }
+      ]
+    },
+    {
+      "run_id": "199",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements (title, axis labels, tick labels) are fully visible and not clipped or overlapping. Observed The rightmost part of the x-axis label 'Response Time (ms)' and the tick label '60' are clipped by the figure border."
+        }
+      ]
+    },
+    {
+      "run_id": "200",
+      "errors": [
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The y-axis must start at 0. Observed The y-axis starts at 25, as seen in the leftmost tick label on the y-axis."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The y-axis must start at 0. Observed The y-axis starts at 25, not 0, as the lowest tick mark is 25."
+        }
+      ]
+    },
+    {
+      "run_id": "202",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The x-axis label 'Four separate samples' should be clearly visible and not clipped or overlapping with other elements. Observed In both subplots, the x-axis label 'Four separate samples' is partially clipped at the bottom edge of the figure, making it partially obscured."
+        }
+      ]
+    },
+    {
+      "run_id": "203",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "Expected The chart must use a polar projection. Observed The plot uses a Cartesian coordinate system with x and y axes, not a polar projection."
+        },
+        {
+          "family": "wrong_data",
+          "evidence": "Expected The color of each point should be determined by its angle from the positive x-axis, represented in the HSV color space. Observed The color of the points is determined by the angle, but the colorbar is labeled 'Angle (radians)' and the color scale is not explicitly in HSV. The colorbar is not properly labeled to indicate the color mapping."
+        },
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All text elements, including the title and axis labels, should be fully visible and not clipped or overlapping. Observed The title 'Polar scatter: area grows with the square of the radius' is partially clipped at the top edge of the plot area."
+        }
+      ]
+    },
+    {
+      "run_id": "204",
+      "errors": []
+    },
+    {
+      "run_id": "205",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The final phase 'Hurray!' should be highlighted with a blue color and bold font. Observed The 'Hurray!' label is partially clipped at the top, and the text is not fully visible. The label is also not bold, and the color is blue, but the clipping makes it hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "206",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected All plotted elements, including the parametric curve and error bars, should be clearly visible without being obscured by other elements or the scale. Observed The error bars are heavily clustered and overlap with each other and the parametric curve, making it difficult to distinguish individual error bars and their corresponding data points."
+        }
+      ]
+    },
+    {
+      "run_id": "208",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The run did not supply the required figure.png artifact."
+        }
+      ]
+    },
+    {
+      "run_id": "209",
+      "errors": []
+    },
+    {
+      "run_id": "210",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Axes labeled 'u', 'v', and 'w' with legible text. Observed The 'u' and 'v' axis labels are partially cut off at the edges of the plot, making them hard to read."
+        }
+      ]
+    },
+    {
+      "run_id": "212",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Legend clearly identifies each species by its corresponding color. Observed The legend is partially clipped at the top of the plot, with the text 'se' visible but the full species names cut off, making it unreadable."
+        }
+      ]
+    },
+    {
+      "run_id": "213",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected No clipped or overlapping text; all labels and data should be fully visible. Observed The text 'Q1 = 642 Median = 714 Q3 = 777' is partially clipped at the top of the box plot, with the 'Q3 = 777' portion cut off."
+        }
+      ]
+    },
+    {
+      "run_id": "214",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected The y-axis should be elongated to twice the length of the x-axis to distinctly space the frequency lines. Observed The y-axis (Frequency) appears to be approximately the same length as the x-axis (Time), not twice as long. The plot dimensions do not meet the required elongation."
+        }
+      ]
+    },
+    {
+      "run_id": "216",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "Expected Text annotation identifying the topic with the highest Disagree share must be clearly visible and legible. Observed The text annotation 'Highest disagreement: Open Floor Plans (48%)' is present but is clipped at the top edge of the chart, making it partially obscured and hard to read."
+        }
+      ]
+    }
+  ]
+}

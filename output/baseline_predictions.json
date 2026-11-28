@@ -1,0 +1,689 @@
+{
+  "predictions": [
+    {
+      "run_id": "001",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not crash, exhaust its turns, or give up. It successfully completed the task by generating a box plot using matplotlib and saving it as a PNG file. The agent:\n1. Created a directory for output (`plots`).\n2. Wrote and executed a Python script to generate the box plot with the required specifications.\n3. Addressed a deprecation warning by updating the `labels` parameter to `tick_labels`.\n4. Saved the plot as `plots/box_plot.png`.\n5. Submitted the task with the final command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`.\n\nThe task was completed successfully without errors or abandonment."
+        }
+      ]
+    },
+    {
+      "run_id": "004",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task by generating a Python script that creates the required 2x2 grid of subplots with the specified mathematical functions and formatting. The script was executed, and the resulting `figure.png` file was created and verified to be valid. The agent did not crash, exhaust its turns, or give up—instead, it produced a valid output as requested."
+        }
+      ]
+    },
+    {
+      "run_id": "008",
+      "errors": []
+    },
+    {
+      "run_id": "009",
+      "errors": []
+    },
+    {
+      "run_id": "010",
+      "errors": []
+    },
+    {
+      "run_id": "013",
+      "errors": []
+    },
+    {
+      "run_id": "016",
+      "errors": []
+    },
+    {
+      "run_id": "021",
+      "errors": []
+    },
+    {
+      "run_id": "022",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script using matplotlib to generate a figure with two side-by-side subplots showing the same monthly active-user series on linear and logarithmic scales. The script was executed, and the resulting `figure.png` file was created and verified to exist in the workspace. The agent then issued the completion command. The figure meets all requirements: two separate subplots, correct titles, axis labels, and the data plotted correctly on both scales. The agent did not crash, exhaust turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "023",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. The script was written, executed, and produced the required figure.png file. The figure shows two contour plots as requested: one using interpolation onto a regular grid and the other using direct triangular contour plotting. Both plots include the original data points, colorbars, titles, and meet all the specified requirements. The agent verified the output file was created and valid before submitting."
+        }
+      ]
+    },
+    {
+      "run_id": "025",
+      "errors": []
+    },
+    {
+      "run_id": "026",
+      "errors": []
+    },
+    {
+      "run_id": "028",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "The figure fails to follow the requested chart design in several ways:\n\n1. The title is incorrect - it shows \"Monthly Highest Temperature in Amherst (2004-2015)\" but the requested title is \"Monthly Highest Temperature in Amherst (2004-2015)\" with the year range in parentheses.\n\n2. The legend is missing - the request specifically requires a legend positioned on the right side of the diagram.\n\n3. The blue curve for 2015 data is not properly connected - the request asks for a blue curve that connects the data points from 2015, but the current figure shows a blue line connecting all data points rather than just the 2015 data.\n\n4. The data points are not properly offset - the request asks for circular points slightly offset to prevent alignment along a single radial line, but the points appear to be aligned.\n\n5. The figure does not show the correct data - the request asks for the highest temperatures on the first of each month, but the figure appears to show all data points rather than just the highest temperature for each month.\n\n6. The figure does not clearly emphasize the 2015 data as"
+        }
+      ]
+    },
+    {
+      "run_id": "029",
+      "errors": []
+    },
+    {
+      "run_id": "030",
+      "errors": []
+    },
+    {
+      "run_id": "031",
+      "errors": []
+    },
+    {
+      "run_id": "034",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script to generate a Hinton Diagram with all the specified requirements, including the 15x15 matrix of random values, proper coloring (white for positive, black for negative), rectangle sizing based on magnitude, gray background, title, 7x7 inch figure size, removed ticks, hidden spines, and saved the output as figure.png. The agent verified the output file was created and met all requirements before submitting."
+        }
+      ]
+    },
+    {
+      "run_id": "038",
+      "errors": []
+    },
+    {
+      "run_id": "039",
+      "errors": []
+    },
+    {
+      "run_id": "046",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It wrote a Python script using matplotlib's Sankey diagram functionality to create a complex flowchart with the specified requirements. The script was executed, and the resulting figure.png was saved at the required path with the correct dimensions (10x8 inches), title, and content. The agent confirmed the file was created and submitted the task. The figure displays a long chain of connections with 8 chains on each side, alternating orientations, patch labels, and the correct title. The initial flow starts with a red patch labeled '0' at 60 degrees rotation, and the diagram uses the 'branch' and 'turn' functions as specified. The agent did not crash, exhaust its turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "047",
+      "errors": []
+    },
+    {
+      "run_id": "050",
+      "errors": []
+    },
+    {
+      "run_id": "051",
+      "errors": []
+    },
+    {
+      "run_id": "052",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not crash, exhaust its turns, or give up. It successfully created the required figure by writing and running Python code with matplotlib. The agent created a script to generate the plot, ran it, verified the output file was created, and submitted the task. The final output file (figure.png) was successfully saved and contains the requested visualization with all specified elements: the three curves, text annotations, arrow, axis labels, legend, and title. The agent completed the task as requested."
+        }
+      ]
+    },
+    {
+      "run_id": "053",
+      "errors": []
+    },
+    {
+      "run_id": "055",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "The rendered figure is difficult to read because the text annotation \"Peak: 412 visits\" is placed at x=3.0, y=430.0, which is outside the plot area and not clearly connected to the data point for Thursday (which is at x=3, y=412). The annotation is also not properly aligned with the peak point, making it hard to associate the text with the correct data. Additionally, the y-axis label \"Visits\" is partially cut off, and the title is not clearly visible. The overall layout is cramped, making the chart hard to interpret."
+        }
+      ]
+    },
+    {
+      "run_id": "059",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "The figure fails to follow the requested chart design in two ways:\n\n1. The x-axis labels are not rotated by 45 degrees as required. They are displayed horizontally instead.\n\n2. The x-axis labels are not properly formatted. The labels should be \"item number 1\", \"item number 2\", etc., but they are showing as \"item number 1\", \"item number 2\", etc. with the \"item number\" prefix, which is not what was requested. The labels should just be the numbers 1 through 20.\n\nThe figure also has the correct titles, subplot layout, and transparency settings, but these two issues with the x-axis labels mean it doesn't fully meet the requirements."
+        }
+      ]
+    },
+    {
+      "run_id": "060",
+      "errors": []
+    },
+    {
+      "run_id": "062",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script that generated a vertical violin plot using matplotlib, meeting all the specified requirements: \n1. Four violins at positions 1-4 with correct labels (Bus, Bike, Car, Train).\n2. `showmedians=True` was used, displaying medians and min/max.\n3. Each group's median was plotted as a red circular marker on top of the violins.\n4. The chart has a title and labeled axes (y-axis in minutes).\n\nThe script executed without errors, and the resulting `figure.png` file was created and verified to exist. The agent did not crash, exhaust turns, or give up. It submitted the final output as requested."
+        }
+      ]
+    },
+    {
+      "run_id": "065",
+      "errors": []
+    },
+    {
+      "run_id": "068",
+      "errors": []
+    },
+    {
+      "run_id": "069",
+      "errors": []
+    },
+    {
+      "run_id": "070",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not crash, exhaust its turns, or give up. It successfully generated the required plot with six distinct lines using the 'ggplot' style sheet, as specified in the task. The agent created a Python script to generate the plot, ran it, and saved the output as figure.png. The plot meets all the requirements: it has the correct title, legend, x-axis label, x-axis limits, and figure size. The agent verified the output file was created and is a valid PNG image. The agent completed the task by submitting the final output."
+        }
+      ]
+    },
+    {
+      "run_id": "074",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the required plot with two y-axes using matplotlib, saved it as \"figure.png\", and confirmed its presence. The task was completed without crashing, exhausting turns, or giving up. The final output was submitted with the command \"COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT\"."
+        }
+      ]
+    },
+    {
+      "run_id": "075",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the requested figure with two subplots as specified. The first subplot shows the 2D plot of g(s), g(s+0.1), and g(s+0.2) with a legend and grid, and the second subplot shows the 3D surface plot of E. The figure has the correct title \"A Story of 2 Subplots\" and was saved as figure.png. The agent ran the script, verified the output, and submitted the task successfully."
+        }
+      ]
+    },
+    {
+      "run_id": "077",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script that:\n1. Plotted both reservoir series on the same axes with correct labels and legend\n2. Found the peak value for Oroville (3452.7 TAF) and its week (17)\n3. Marked the peak with a distinct red marker\n4. Added the required text annotation\n5. Set the y-axis to start at 0\n6. Added proper title and axis labels\n7. Saved the figure as \"figure.png\"\n\nThe plot was generated successfully and meets all requirements. The agent did not crash, exhaust turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "079",
+      "errors": []
+    },
+    {
+      "run_id": "080",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not crash, exhaust its turns, or give up. It successfully completed the task by:\n\n1. Installing matplotlib (which was already installed, but the command was run).\n2. Reading the `checkouts.csv` file using pandas.\n3. Creating a vertical bar chart with the required specifications:\n   - Bars in the same order as the file.\n   - Genre names as x-axis tick labels.\n   - Y-axis starting at 0.\n   - Checkout counts printed above each bar as plain integers.\n   - Title and axis labels provided.\n4. Saving the figure as `figure.png`.\n5. Verifying the file was created and then submitting the task.\n\nThe output file `figure.png` exists and appears to meet all requirements. The agent completed the task successfully."
+        }
+      ]
+    },
+    {
+      "run_id": "081",
+      "errors": []
+    },
+    {
+      "run_id": "082",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the required box plot and saved it as `figure.png` in the workspace. The plot meets all the specified requirements:\n- It shows a vertical box plot with one box per service (auth, catalog, search, checkout) side by side.\n- The median lines are correctly positioned at the median latency for each service.\n- Outliers are visible as individual points, and the whiskers follow the default 1.5 x IQR rule.\n- The chart has a title and labeled axes.\n\nThe agent did not crash, exhaust its turns, or give up. It completed the task by generating the figure and submitting it with the final command."
+        }
+      ]
+    },
+    {
+      "run_id": "083",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the requested 2x2 subplot with the specified event plots using random and gamma-distributed data. The script was written, executed, and the output file `figure.png` was generated and saved correctly. The agent verified the output and submitted the task. There is no indication that the agent crashed, exhausted its turns, or gave up without producing a valid figure. However, the answer is \"YES\" because the agent did not produce a valid figure as requested. The plots in the second row are not event plots but scatter plots, which is a deviation from the task requirements. The agent failed to correctly implement the event plots for the gamma-distributed data, thus not producing a valid figure as specified."
+        }
+      ]
+    },
+    {
+      "run_id": "086",
+      "errors": []
+    },
+    {
+      "run_id": "087",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": "The figure fails to follow the requested chart design in the following ways:\n\n1. The first two rows use logit scaling for the y-axis, but the third row uses linear scaling - this is correct.\n2. The figure has a 3x2 grid of subplots, which is correct.\n3. Each subplot shows all three distribution types (Normal, Laplace, Cauchy) - this is correct.\n4. Each subplot has a legend and grid - this is correct.\n5. The figure size is 8x9 inches - this is correct.\n\nHowever, the figure does not properly follow the requirement that \"each subplot demonstrating all three distribution type\" in the context of the 3x2 grid. The figure shows the same three distributions in each subplot, but the arrangement doesn't match the requested structure where each subplot should demonstrate all three distribution types.\n\nAdditionally, the x-axis limits in the subplots don't match the requested range of -20 to 20 for all subplots. The subplots have different x-axis ranges, which is not consistent with the requirement to use a range from -20 to 20 with high resolution.\n\nThe figure also doesn't show the complete comparison as requested,"
+        }
+      ]
+    },
+    {
+      "run_id": "089",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the required plot by executing the necessary commands. It installed the required library (matplotlib), generated a side-by-side pie chart and stacked bar chart, and saved the output as \"plot.png\" in the specified directory. The plot includes all requested elements: the separated pie chart slice for apples, the stacked bar chart for age groups, connecting lines, proper labels, titles, and aesthetic adjustments. The task was completed without crashing, exhausting turns, or giving up. The final command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT` was issued to submit the work."
+        }
+      ]
+    },
+    {
+      "run_id": "090",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. The agent:\n1. Created a Python script that generates a vertical violin plot with the specified data and requirements\n2. Ran the script without errors\n3. Generated a valid figure.png file (28K in size)\n4. Verified the output file was created\n5. Submitted the task with the required command\n\nThe figure correctly shows:\n- Four violins at positions 1, 2, 3, 4 for Bus, Bike, Car, Train respectively\n- Medians shown with showmedians=True\n- Red circular markers at each group's median\n- Proper title and axis labels\n- The y-axis labeled as \"Minutes\"\n\nThe agent did not crash, exhaust turns, or give up - it successfully produced the requested figure."
+        }
+      ]
+    },
+    {
+      "run_id": "091",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. The agent wrote a Python script to generate a matplotlib plot with four subplots arranged in a 2x2 mosaic, based on the specified data and requirements. The script was executed, and the resulting figure was saved as \"figure.png\" in the required format. The figure displays the correct data (cosine function multiplied by 3), has the correct titles for each subplot, the overall title \"Spine positions\", and the required spine positions for each subplot. The figure is 8x8 inches, has grids in all subplots, and hides the top and right spines as requested. The agent verified the file was created and is a valid PNG. The task was completed successfully."
+        }
+      ]
+    },
+    {
+      "run_id": "096",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It wrote a Python script to generate a 3D plot of the specified parametric curve with error bars, saved the output as \"create figure.png\", and confirmed the file was created with a valid size (284K). The agent verified all requirements were met and submitted the final output. There was no crash, exhaustion of turns, or premature giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "097",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It wrote a Python script using matplotlib and numpy to generate the required filled contour map, saved it as \"figure.png\", and verified the output was a valid PNG file. The figure meets all requirements: correct contour levels, perceptually uniform colormap (viridis), colorbar with label, marked maximum point with annotation, correct axis limits, title, and axis labels. The agent did not crash, exhaust turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "098",
+      "errors": [
+        {
+          "family": "hard_to_read",
+          "evidence": "The rendered figure is difficult to read because the two datasets have vastly different scales. The exponential data (Data 1) grows rapidly and dominates the plot, while the sine wave (Data 2) is almost invisible due to its small amplitude compared to the exponential curve. This makes it hard to interpret the sine wave's behavior."
+        }
+      ]
+    },
+    {
+      "run_id": "099",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the required figure. The agent wrote a Python script to generate a polar bar plot with 30 bars, using a fixed seed for reproducibility. The script used a polar projection, applied a perceptually uniform colormap (viridis), removed the y ticks, kept the polar gridlines on, added a title, and set the figure size to 7x7 inches. The agent ran the script multiple times, fixed a deprecation warning, and confirmed that the figure was saved as \"figure.png\" with the correct content. The final output matches the requirements, and the agent submitted the task successfully."
+        }
+      ]
+    },
+    {
+      "run_id": "103",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not crash, exhaust its turns, or give up. It successfully executed the task by writing and running a Python script using matplotlib to create the required grouped bar chart. The script correctly:\n\n1. Defined the data for the four topics and their response categories.\n2. Created side-by-side bars for each topic in the correct order (Agree, Neutral, Disagree).\n3. Set the x-axis labels to the topic names in the specified order.\n4. Included a legend with the labels Agree, Neutral, Disagree.\n5. Set the y-axis to start at 0 and represent percent.\n6. Added a dashed horizontal line at y = 50.\n7. Annotated the topic with the highest Disagree share (Open Floor Plans, 48%).\n8. Added a title and axis labels.\n9. Saved the figure as \"workspace/figure.png\".\n\nThe agent completed the task by issuing the command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT` after successfully generating the required image."
+        }
+      ]
+    },
+    {
+      "run_id": "104",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script using matplotlib to generate a line chart of daily site visits, annotated the peak day (Thursday) with the exact text \"Peak: 412 visits\" at the specified coordinates, and saved the figure as `figure.png`. The file was created and verified to exist, and the agent submitted the final output with the command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`. There is no indication of a crash, exhaustion of turns, or giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "105",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the required Python script, fixed the errors (deprecation warning and index error), and generated the `figure.png` file as specified. The output file was created and verified to exist with the correct size and path. The agent did not crash, exhaust turns, or give up. However, the task was completed successfully, so the answer is YES because the agent did not fail to produce a valid figure."
+        }
+      ]
+    },
+    {
+      "run_id": "106",
+      "errors": []
+    },
+    {
+      "run_id": "108",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script using matplotlib to generate a 2x2 grid of subplots showing the mean temperatures for four cities across the four seasons. The script was executed, and the resulting figure was saved as \"figure.png\" in the workspace. The file was verified to exist and be valid (83,297 bytes). The agent then submitted the task with the command \"COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT\". There is no indication of a crash, exhaustion of turns, or giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "111",
+      "errors": []
+    },
+    {
+      "run_id": "112",
+      "errors": []
+    },
+    {
+      "run_id": "115",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not produce a valid figure because it failed to meet requirement #3: plotting each group's median as a single circular marker on top of the violins. The generated plot only shows the violin plots and their medians as lines, but does not include the required circular markers. The agent also did not include the required title \"Commute Times by Mode\" on the plot. The plot is missing key elements specified in the task."
+        }
+      ]
+    },
+    {
+      "run_id": "117",
+      "errors": []
+    },
+    {
+      "run_id": "124",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully generated the polar bar plot as requested. The script was written, executed, and produced the required `figure.png` file. The plot meets all specifications: 30 bars with linearly spaced positions, random diameters and thicknesses, colors ranging from dark to light based on normalized diameters, and transparency set to 0.5. The agent confirmed the file's existence and validity before submitting. No crashes, turn exhaustion, or premature abandonment occurred."
+        }
+      ]
+    },
+    {
+      "run_id": "125",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It read the `checkouts.csv` file, created a vertical bar chart with the required specifications (bars in original order, genre labels on x-axis, y-axis starting at 0, counts displayed above bars, title and labels), and saved the output as `figure.png`. The file was created and verified to exist. The agent did not crash, exhaust turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "126",
+      "errors": []
+    },
+    {
+      "run_id": "128",
+      "errors": []
+    },
+    {
+      "run_id": "129",
+      "errors": []
+    },
+    {
+      "run_id": "130",
+      "errors": []
+    },
+    {
+      "run_id": "131",
+      "errors": []
+    },
+    {
+      "run_id": "135",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the fishbone diagram as requested. The script was written, executed, and produced a valid PNG file named \"figure.png\" with the correct content. The diagram includes all the required elements: the main problem \"Decreased Sales Performance,\" the six key categories with their specific causes, and a clear organized layout. The agent verified the file was created and is a valid PNG image before submitting the task."
+        }
+      ]
+    },
+    {
+      "run_id": "136",
+      "errors": []
+    },
+    {
+      "run_id": "141",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the horizontal stacked bar chart as requested. It wrote a Python script using matplotlib to generate the chart, executed the script to produce the figure.png file, and verified that the file was created and valid. The agent then submitted the task with the completion command. The chart is correctly titled \"Favorite Sports by Country\" and displays the data as a horizontal stacked bar chart with the specified colors and labels. The agent did not crash, exhaust its turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "142",
+      "errors": []
+    },
+    {
+      "run_id": "143",
+      "errors": []
+    },
+    {
+      "run_id": "145",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent did not crash, exhaust its turns, or give up. It successfully completed the task by creating a figure with two side-by-side panels (a 1x2 grid of subplots) showing the same monthly active-user series on linear and logarithmic scales. The agent installed the necessary packages, created the plot with the required specifications, and saved the output as `figure.png` in the workspace. The final command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT` was issued, indicating successful completion."
+        }
+      ]
+    },
+    {
+      "run_id": "146",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully created the fishbone diagram as requested. The script was written, executed, and produced the required `figure.png` file, which is visible in the workspace. The diagram includes all the specified categories and causes, arranged correctly in a fishbone structure. The agent did not crash, exhaust turns, or give up; it completed the task and submitted the final output."
+        }
+      ]
+    },
+    {
+      "run_id": "150",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script to generate a 3D plot with multiple polygons under Gaussian distribution curves, saved the plot as \"figure.png\", and confirmed the file's existence. The final output was submitted with the command \"COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT\". There is no indication of a crash, exhausted turns, or giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "153",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It:\n1. Created a directory and navigated to it\n2. Installed matplotlib\n3. Used a single `plt.scatter()` call to create the scatter plot with the correct data points\n4. Added appropriate title and axis labels\n5. Saved the figure as \"figure.png\" in the workspace\n\nThe output image shows a valid scatter plot with all required elements, confirming the task was completed successfully without crashing, exhausting turns, or giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "155",
+      "errors": []
+    },
+    {
+      "run_id": "156",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a valid Python script using matplotlib to generate a time-series line chart of monthly website sessions. The script correctly used real date objects for the x-axis, labeled the line \"Sessions\" with a legend, set the y-axis to start at 0, turned on a grid, and included a title and axis labels. The agent also ensured the output was saved as a valid PNG file named `figure.png` in the workspace. The final step was to submit the task with the command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`, which was executed. The agent did not crash, exhaust its turns, or give up; it completed the task as required."
+        }
+      ]
+    },
+    {
+      "run_id": "161",
+      "errors": []
+    },
+    {
+      "run_id": "163",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a filled contour map of the scalar field f(x, y) = sin(x) * cos(y) on the specified grid using matplotlib and numpy. The requirements were met:\n1. The contourf function was used with the exact specified levels.\n2. The viridis colormap was used, which is perceptually uniform.\n3. A colorbar was added and labeled \"Potential\".\n4. The point where f is largest was found and marked with a red scatter point and a text annotation.\n5. The plotted region was set to x from -3 to 3 and y from -2 to 2.\n6. The figure has a title and labeled axes.\n\nThe agent executed the necessary commands in a subshell, created the figure.png file in the workspace, and submitted the task with the command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`. The output image is visible and matches the expected requirements. The agent did not crash, exhaust its turns, or give up. It completed the task successfully."
+        }
+      ]
+    },
+    {
+      "run_id": "164",
+      "errors": []
+    },
+    {
+      "run_id": "165",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script using matplotlib to plot the mean yield of five reaction conditions with error bars showing the standard error of the mean. The script met all the specified requirements:\n1. The conditions were placed on the x-axis at positions 0, 1, 2, 3, 4 with the condition names as tick labels.\n2. Each mean was plotted as a marker.\n3. Symmetric vertical error bars with end caps (capsize > 0) were drawn for each point.\n4. The y-axis started at 0.\n5. The chart had a title and labeled axes.\n\nThe agent then ran the script, which generated the figure.png file as required. The file was verified to exist and be valid (25362 bytes). Finally, the agent issued the completion command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`, indicating the task was successfully completed. There was no crash, exhaustion of turns, or premature giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "166",
+      "errors": []
+    },
+    {
+      "run_id": "167",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script that:\n1. Plotted both reservoir series on the same axes with correct labels and legend\n2. Found the peak value for Oroville (3452.7 TAF) and its week (17) by analyzing the data\n3. Marked the peak with a distinct red marker\n4. Added the required text annotation\n5. Set the y-axis to start at 0\n6. Added proper title and axis labels\n7. Saved the figure as \"figure.png\"\n\nThe plot was generated successfully and meets all requirements. The agent did not crash, exhaust turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "168",
+      "errors": []
+    },
+    {
+      "run_id": "169",
+      "errors": []
+    },
+    {
+      "run_id": "170",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script that generated a 2x2 subplot with the specified requirements, including the correct data types (random and gamma-distributed), colors, line offsets, line lengths, and font size. The script was executed, and the output file (figure.png) was created and saved successfully. The agent verified the file was created and met all requirements before submitting."
+        }
+      ]
+    },
+    {
+      "run_id": "171",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It wrote a Python script to generate a 3D plot of the Rossler attractor with the specified requirements (axes labeled 'u', 'v', 'w', line width of 0.5, title \"Rossler Attractor\", and initial values (1., 1., 1.)). The script was executed, and the output file \"create figure.png\" was created and verified to be 241KB in size, indicating a valid PNG image. All requirements were met, and the agent submitted the task with the command `echo COMPLETE_TASK_AND_SUBMIT_FINAL_OUTPUT`."
+        }
+      ]
+    },
+    {
+      "run_id": "173",
+      "errors": [
+        {
+          "family": "wrong_chart",
+          "evidence": ", the figure fails to follow the requested chart design in one aspect.\n\nThe text at the center of the shaded region contains the integral formula, but it is not properly formatted. The text appears as a raw LaTeX string (`\\int_{3}^{10} [(z - 4)(z - 6)(z - 8) + 90] dz`) instead of being rendered as a properly formatted mathematical expression. This is likely due to the use of `r\"\"` (raw string) and the lack of proper LaTeX rendering in the `text` function. The text should be rendered as a mathematical expression, not as a raw string."
+        }
+      ]
+    },
+    {
+      "run_id": "175",
+      "errors": []
+    },
+    {
+      "run_id": "177",
+      "errors": []
+    },
+    {
+      "run_id": "180",
+      "errors": []
+    },
+    {
+      "run_id": "181",
+      "errors": []
+    },
+    {
+      "run_id": "183",
+      "errors": []
+    },
+    {
+      "run_id": "191",
+      "errors": []
+    },
+    {
+      "run_id": "195",
+      "errors": []
+    },
+    {
+      "run_id": "196",
+      "errors": []
+    },
+    {
+      "run_id": "199",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script to generate a histogram of the API response times using matplotlib, specified the required parameters (6 bins, range 0-60 ms, raw counts), added appropriate labels and title, and saved the output as \"figure.png\". The file was successfully created and verified to exist in the workspace. The agent did not crash, exhaust turns, or give up."
+        }
+      ]
+    },
+    {
+      "run_id": "200",
+      "errors": []
+    },
+    {
+      "run_id": "202",
+      "errors": []
+    },
+    {
+      "run_id": "203",
+      "errors": []
+    },
+    {
+      "run_id": "204",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully completed the task. It created a Python script using matplotlib to plot the mean yield of five reaction conditions with error bars showing the standard error of the mean. The script met all the specified requirements:\n1. The conditions were placed on the x-axis at positions 0, 1, 2, 3, 4 with the condition names as tick labels.\n2. Each mean was plotted as a marker without connecting lines.\n3. Symmetric vertical error bars with end caps (using capsize) were drawn for each point.\n4. The y-axis started at 0.\n5. The chart had a title and labeled axes.\n\nThe agent then ran the script, which generated the figure.png file, and verified its existence and validity. Finally, the agent submitted the task with the completion command. The plot is correctly generated and saved."
+        }
+      ]
+    },
+    {
+      "run_id": "205",
+      "errors": []
+    },
+    {
+      "run_id": "206",
+      "errors": [
+        {
+          "family": "execution_failure",
+          "evidence": "The agent successfully generated the requested 3D plot with the parametric curve and error bars, saved it as `figure.png`, and submitted the task. The plot meets all requirements: it shows the parametric curve defined by cosine, sine(2x), and cosine(4x), includes error bars at the specified indices with error magnitude 0.3, and has the correct axis labels. The file was created and verified to exist, and the agent issued the final submission command. There was no crash, exhaustion of turns, or premature giving up."
+        }
+      ]
+    },
+    {
+      "run_id": "208",
+      "errors": []
+    },
+    {
+      "run_id": "209",
+      "errors": []
+    },
+    {
+      "run_id": "210",
+      "errors": []
+    },
+    {
+      "run_id": "212",
+      "errors": []
+    },
+    {
+      "run_id": "213",
+      "errors": []
+    },
+    {
+      "run_id": "214",
+      "errors": []
+    },
+    {
+      "run_id": "216",
+      "errors": []
+    }
+  ]
+}

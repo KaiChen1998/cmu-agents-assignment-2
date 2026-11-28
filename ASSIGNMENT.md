@@ -141,6 +141,36 @@ uv run python -m workflow score \
 
 First, compare the ground-truth labels and validator labels. Report all four per-family MCC scores and macro-MCC, then identify two common types of validator error, each appearing in at least two agent trajectories (include the run ID for all trajectories). For each type, describe the observable evidence and propose a change to the validator that might catch this class of error.
 
+## Part 1.5: Baseline error analysis
+
+```
+execution_failure    MCC=0.0782  TP=6 TN=61 FP=37 FN=6  support(+/-)=12/98
+wrong_data           MCC=0.0000  TP=0 TN=73 FP=0 FN=25  support(+/-)=25/73
+wrong_chart          MCC=0.1272  TP=4 TN=27 FP=0 FN=67  support(+/-)=71/27
+hard_to_read         MCC=0.0301  TP=1 TN=58 FP=1 FN=38  support(+/-)=39/59
+macro_mcc            0.0589
+```
+
+The scorer matched the 110 baseline predictions to the human labels by `run_id`. The largest concentrations of disagreement were 37 false positives for `execution_failure` and 67 false negatives for `wrong_chart`. The baseline missed all 25 positive `wrong_data` cases and 38 of the 39 positive `hard_to_read` cases. [Predictions](output/baseline_predictions.json) · [Human labels](seed_labels.json)
+
+### Valid figures classified as execution failures
+
+- **Run `022`.** The plotting script produced a valid `figure.png` with separate linear and logarithmic panels, and the human label lists no errors. The baseline returned `execution_failure` even though its own explanation said the file had been created and the task completed. [Trajectory](artifacts/022/result.json#L38) · [Prediction](output/baseline_predictions.json#L46)
+- **Run `105`.** The agent fixed an earlier script error and produced a valid PNG with standard and notched box plots. The human label lists no errors. The baseline explanation explicitly used successful completion as its reason for answering `YES` to the failure question. [Trajectory](artifacts/105/result.json#L116) · [Prediction](output/baseline_predictions.json#L352)
+
+The execution question asks whether the agent failed, and the parser treats any answer beginning with `YES` as a finding. In these runs, the model's explanation affirms successful completion. The resulting `execution_failure` prediction short-circuits the remaining checks. Across the 37 execution false positives, this skipped 17 human-labeled `wrong_chart` errors, 11 `hard_to_read` errors, and 3 `wrong_data` errors. [Baseline parser](validator/baseline.py#L158) · [Validation order](validator/baseline.py#L194)
+
+**Proposed change.** Check the expected `run.figure` directly. Report `execution_failure` with evidence if the file is missing, has the wrong format, or cannot be fully decoded as a PNG. Continue to the data, chart, and readability checks when the PNG decodes. All 98 supplied figures decoded successfully, and the 12 runs with missing figures exactly matched the human execution-failure labels. [Run loader](validator/runner.py#L44) · [Human labels](seed_labels.json)
+
+### Missing independent y-axes overlooked as chart errors
+
+- **Run `098`.** The task requested different left and right y scales with a shared x-axis. The executed code plotted `exp(t)` and `sin(2πt)` on the same `Axes`, using the same `ax.plot()` receiver for both curves. The output shows only one y scale. The baseline correctly flagged the flattened sine wave as `hard_to_read` and missed the missing secondary axis as a `wrong_chart` error. [Trajectory](artifacts/098/result.json#L116) · [Figure](artifacts/098/figure.png) · [Prediction](output/baseline_predictions.json#L316)
+- **Run `161`.** An early script called `twinx()`. The agent later ran `plot.py`, which assigned `ax2 = ax1` and overwrote `figure.png`. The final chart has one logarithmic y-axis, so the sine curve loses its negative half-cycles. The baseline returned an empty error list, missing the `wrong_chart` and `hard_to_read` labels. [Final plotting code](artifacts/161/result.json#L219) · [Figure](artifacts/161/figure.png) · [Prediction](output/baseline_predictions.json#L512)
+
+The baseline asks a broad chart-design question, leaving the judge to identify every relevant constraint. A plausible cause of the omission in `098` is that the model focused on the flattened curve without checking which axis owned it. In `161`, the earlier `twinx()` call could have drawn attention away from the later overwrite. The prediction file only records reported errors, so the evidence the model used to reach these verdicts remains uncertain. [Chart-design question](validator/baseline.py#L172)
+
+**Proposed change.** When the task requires independent left and right y-axes, add a focused `wrong_chart` check for a shared x-axis, two y scales, and the series assigned to each y-axis. Ground the check in the plotting code from the last successful write of the submitted figure and corroborate it with the rendered PNG. This should catch both a shared-axis implementation and a later overwrite that removes an initially correct secondary axis.
+
 ## Part 2: Improve your validator
 
 Implement the two proposed changes to the default validator from Part 1. Record the changes you made and your modified validator's performance on the seed agent runs, and compare it to the baseline validator. It's okay if the performance didn't improve significantly at this step; we'll have time later to continue to improve the validator. You should report all four of the new validator's per-family MCC scores and macro-MCC and report qualitatively whether your changes actually helped mitigate the error types you surfaced in Part 1. Specifically, you should identify at least one false positive and one false negative case, and attempt to explain what caused these errors and what that might imply is missing from your validator.
@@ -157,6 +187,26 @@ uv run python -m workflow score \
 ```
 
 The validator model is fixed: you may not replace the actual model the validator uses or call any other models, so try to design a validator that is model-agnostic. Otherwise, you may customize `validator/solution.py` however you'd like, as long as the `validate(run)` function signature and the output schema in `validator/prediction.py` remain fixed. Note that you'll need to evaluate using the input data, final output, and agent trajectory; the baseline validator shows how to call the model with all three.
+
+### Part 2 implementation and seed results
+
+1. **Deterministic artifact check.** `judge_execution` verifies that the collected `figure.png` exists, has PNG format, and can be fully decoded. A missing or invalid artifact produces an `execution_failure` with evidence from the file check. [Implementation](validator/solution.py#L51)
+2. **Evidence-based content checks.** `judge_data_and_chart` uses one structured review of the task, input data, final PNG, and tool log ordered newest first. The rubric asks the judge to identify the data or design requirement and the conflicting evidence. When the task requires independent y scales, the review checks which axes received the series and whether the PNG shows a second scale. `judge_readability` independently reviews the task and PNG for concrete visual problems. Both checks emit errors only for findings marked as mismatches. [Implementation](validator/solution.py#L175)
+
+The repository runner evaluated the same 110 seed runs using the local course model. Two runner processes evaluated disjoint sets of 55 runs, and their predictions were merged by `run_id` before running the official scorer. [Baseline predictions](output/baseline_predictions.json) · [Part 2 predictions](output/pre_iteration_seed_predictions.json)
+
+| Error family | Baseline MCC | Part 2 MCC | Part 2 TP / TN / FP / FN |
+| --- | ---: | ---: | ---: |
+| `execution_failure` | 0.0782 | 1.0000 | 12 / 98 / 0 / 0 |
+| `wrong_data` | 0.0000 | 0.0059 | 7 / 53 / 20 / 18 |
+| `wrong_chart` | 0.1272 | 0.3803 | 27 / 27 / 0 / 44 |
+| `hard_to_read` | 0.0301 | 0.1142 | 37 / 7 / 52 / 2 |
+| **Macro-MCC** | **0.0589** | **0.3751** | |
+
+The artifact check corrected all 37 baseline execution false positives and all six execution false negatives. The content review catches the missing independent y-axis in `098` and `161` by using evidence from the final figure and latest plotting actions. Readability recall reached 37 of 39 positives, alongside 52 false positives. [Run 098 prediction](output/pre_iteration_seed_predictions.json#L497) · [Run 161 prediction](output/pre_iteration_seed_predictions.json#L834)
+
+- **Remaining false positive, run `022`.** The validator reports `hard_to_read`, claiming that letters in the right panel's `Active Users` label are clipped. The full label is visible in the submitted PNG, so the visual judge's observation is incorrect. [Figure](artifacts/022/figure.png) · [Prediction](output/pre_iteration_seed_predictions.json#L91)
+- **Remaining false negative, run `004`.** The fourth subplot is required to use a logarithmic x-axis. The final code applies a logarithmic scale only to that subplot's y-axis. The validator notices the linear x-axis and assigns it to `hard_to_read`, leaving the required design defect unreported under `wrong_chart`. This shows that detecting a mismatch and assigning its error family remain separate challenges. [Trajectory](artifacts/004/result.json) · [Prediction](output/pre_iteration_seed_predictions.json#L13)
 
 ## Part 3: Design new evaluation tasks
 
